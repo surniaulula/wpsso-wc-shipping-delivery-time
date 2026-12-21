@@ -83,12 +83,12 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 4.3.0-dev.1 (TBD)**
+**Version 4.3.0-rc.1 (2026/12/21)**
 
 * **New Features**
 	* None.
 * **Improvements**
-	* None.
+	* Updated instantiation syntax for PHP 7/8+.
 * **Bugfixes**
 	* None.
 * **Developer Notes**
@@ -96,7 +96,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 * **Requires At Least**
 	* PHP v7.4.33.
 	* WordPress v6.0.
-	* WPSSO Core v22.9.0.
+	* WPSSO Core v22.10.0-rc.1.
 	* WooCommerce v6.0.0.
 
 **Version 4.2.0 (2026/12/20)**
@@ -135,9 +135,9 @@ Maintenance release.
 
 == Upgrade Notice ==
 
-= 4.3.0-dev.1 =
+= 4.3.0-rc.1 =
 
-(TBD) None.
+(2026/12/21) Updated instantiation syntax for PHP 7/8+.
 
 = 4.2.0 =
 
