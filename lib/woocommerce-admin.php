@@ -95,7 +95,7 @@ if ( ! class_exists( 'WpssoWcsdtWooCommerceAdmin' ) ) {
 
 		public function show_stylesheet() {
 
-			?><style type="text/css">
+			?><style>
 				.woocommerce table.form-table table.shipdept tr.first-row td {
 					padding-top:0;
 				}
