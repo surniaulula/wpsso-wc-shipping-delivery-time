@@ -12,7 +12,7 @@ Requires Plugins: wpsso, woocommerce
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-WC Tested Up To: 11.4.1
+WC Tested Up To: 11.4.2
 Stable Tag: 4.4.0
 
 Shipping delivery time estimates for WooCommerce shipping zones, methods, and classes.
